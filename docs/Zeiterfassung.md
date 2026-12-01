@@ -18,3 +18,21 @@ Die zwischengespeicherten Werte werden an die Web-API geschickt, sobald die Verb
 
 Der Quellcode für die Web-API, mit welcher die Clienten kommunizieren findet man in `apps/zeiterfassung/src/Controller/ScannerPageController.php`.
 
+## Benutzer für die Scanner erstellen
+
+Im Sonata Admin Board muss ein Benutzer für die Scanner erstellt werden.
+Dieser braucht folgende Rollen:
+ * Allgemein -> Teilnehmer "LIST" und "VIEW"
+ * "ROLE_ADMIN_TIMEENTRY_ALL"
+
+Benutzername und Passwort muss in `config.json` von der Client-API eingetragen werden, z.B.:
+
+```json
+{
+  "LOGIN_PAYLOAD": {
+    "API_BASE": "http://localhost:8000",
+    "username": "scanner",
+    "password": "secret"
+  }
+}
+```
