@@ -48,7 +48,7 @@ class ScannerClient
 
     public function getUname(): ?string
     {
-        return $this->uname;
+        return $this->uname??"";
     }
 
     public function setUname(string $uname): static

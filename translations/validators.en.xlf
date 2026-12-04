@@ -713,6 +713,10 @@
         <source>A costumer with this name already exists</source>
         <target>A costumer with this name already exists</target>
       </trans-unit>
+      <trans-unit id="hYxwYvR" resname="{{ value }} not a valid measure. Possible measures: {{ choices }}">
+        <source>{{ value }} not a valid measure. Possible measures: {{ choices }}</source>
+        <target>{{ value }} not a valid measure. Possible measures: {{ choices }}</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

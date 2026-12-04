@@ -229,6 +229,18 @@
         <source>Costumer active</source>
         <target>Kunde ist aktiv</target>
       </trans-unit>
+      <trans-unit id="D3OO7zZ" resname="Measure">
+        <source>Measure</source>
+        <target>Maßnahme</target>
+      </trans-unit>
+      <trans-unit id="VizrrD5" resname="%D Days, %Hh %Im %Ss ago">
+        <source>%D Days, %Hh %Im %Ss ago</source>
+        <target> vor %D Tagen, %Hh %Im %Ss</target>
+      </trans-unit>
+      <trans-unit id="XwivKwZ" resname="%Hh %Im %Ss ago">
+        <source>%Hh %Im %Ss ago</source>
+        <target>vor %Hh %Im %Ss</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

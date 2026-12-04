@@ -51,6 +51,7 @@ class CostumerRepository extends ServiceEntityRepository
     private function guessKey(string $key): string
     {
         $cleanKey = trim(strtolower($key));
+        // TODO: sollte ich wohl in switch ... case ... umschreiben. Falls überhaupt noch gebraucht
         if ($cleanKey == "id")
             return "id";
         else if ($cleanKey == "active")
@@ -61,6 +62,8 @@ class CostumerRepository extends ServiceEntityRepository
             return "lastname";
         else if ($cleanKey == "department")
             return "Department";
+        else if ($cleanKey == "measure")
+            return "Measure";
         else if ($cleanKey == "enddate")
             return "enddate";
         else

@@ -213,6 +213,102 @@
         <source>Costumer active</source>
         <target>Costumer active</target>
       </trans-unit>
+      <trans-unit id="D3OO7zZ" resname="Measure">
+        <source>Measure</source>
+        <target>__Measure</target>
+      </trans-unit>
+      <trans-unit id=".f4YMQS" resname="User Measure">
+        <source>User Measure</source>
+        <target>User Measure</target>
+      </trans-unit>
+      <trans-unit id="VrhXBtx" resname="ScannerClient">
+        <source>ScannerClient</source>
+        <target>ScannerClient</target>
+      </trans-unit>
+      <trans-unit id="gGQ8lHD" resname="Scanner Client">
+        <source>Scanner Client</source>
+        <target>Scanner Client</target>
+      </trans-unit>
+      <trans-unit id="CaO4wKi" resname="Uname">
+        <source>Uname</source>
+        <target>Uname</target>
+      </trans-unit>
+      <trans-unit id="nODxdW." resname="Location">
+        <source>Location</source>
+        <target>Location</target>
+      </trans-unit>
+      <trans-unit id="fyYD3lJ" resname="Last Online">
+        <source>Last Online</source>
+        <target>Last Online</target>
+      </trans-unit>
+      <trans-unit id="t5YzIy4" resname="Logs Today">
+        <source>Logs Today</source>
+        <target>Logs Today</target>
+      </trans-unit>
+      <trans-unit id="8krPXW6" resname="Latest Log">
+        <source>Latest Log</source>
+        <target>Latest Log</target>
+      </trans-unit>
+      <trans-unit id="GrrMPxi" resname="Scanner Client List">
+        <source>Scanner Client List</source>
+        <target>Scanner Client List</target>
+      </trans-unit>
+      <trans-unit id="j9rlWo5" resname="Scanner Client Create">
+        <source>Scanner Client Create</source>
+        <target>Scanner Client Create</target>
+      </trans-unit>
+      <trans-unit id="GGf0dEU" resname="ScannerLogEntry">
+        <source>ScannerLogEntry</source>
+        <target>ScannerLogEntry</target>
+      </trans-unit>
+      <trans-unit id="5SqPk07" resname="Scanner Log Entry">
+        <source>Scanner Log Entry</source>
+        <target>Scanner Log Entry</target>
+      </trans-unit>
+      <trans-unit id="q2_TGUG" resname="Level">
+        <source>Level</source>
+        <target>Level</target>
+      </trans-unit>
+      <trans-unit id="vtsk56f" resname="Message">
+        <source>Message</source>
+        <target>Message</target>
+      </trans-unit>
+      <trans-unit id="90s6bnD" resname="Time Stamp">
+        <source>Time Stamp</source>
+        <target>Time Stamp</target>
+      </trans-unit>
+      <trans-unit id="sD2H5sj" resname="Scanner">
+        <source>Scanner</source>
+        <target>Scanner</target>
+      </trans-unit>
+      <trans-unit id="ZlLcfPk" resname="Scanner Id">
+        <source>Scanner Id</source>
+        <target>Scanner Id</target>
+      </trans-unit>
+      <trans-unit id="Q4es88T" resname="Scanner Log Entry List">
+        <source>Scanner Log Entry List</source>
+        <target>Scanner Log Entry List</target>
+      </trans-unit>
+      <trans-unit id="Eizxt6u" resname="Scanner Log Entry Create">
+        <source>Scanner Log Entry Create</source>
+        <target>Scanner Log Entry Create</target>
+      </trans-unit>
+      <trans-unit id="8p.sUwB" resname="view todays logs">
+        <source>view todays logs</source>
+        <target>view todays logs</target>
+      </trans-unit>
+      <trans-unit id="kZkHlMf" resname="%firstname% %lastname% in %dep% could not be added: %cause%">
+        <source>%firstname% %lastname% in %dep% could not be added: %cause%</source>
+        <target>%firstname% %lastname% in %dep% could not be added: %cause%</target>
+      </trans-unit>
+      <trans-unit id="VizrrD5" resname="%D Days, %Hh %Im %Ss ago">
+        <source>%D Days, %Hh %Im %Ss ago</source>
+        <target>%D Days, %Hh %Im %Ss ago</target>
+      </trans-unit>
+      <trans-unit id="XwivKwZ" resname="%Hh %Im %Ss ago">
+        <source>%Hh %Im %Ss ago</source>
+        <target>%Hh %Im %Ss ago</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

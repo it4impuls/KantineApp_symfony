@@ -713,6 +713,10 @@
         <source>Please select a user.</source>
         <target>Bitte Teilnehmer Auswählen.</target>
       </trans-unit>
+      <trans-unit id="hYxwYvR" resname="{{ value }} not a valid measure. Possible measures: {{ choices }}">
+        <source>{{ value }} not a valid measure. Possible measures: {{ choices }}</source>
+        <target>{{ value }} kein valider Maßnahme. Mögliche Maßnahmen: {{ choices }}</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

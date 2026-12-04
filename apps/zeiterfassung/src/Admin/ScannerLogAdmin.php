@@ -16,7 +16,6 @@ use Sonata\DoctrineORMAdminBundle\Filter\DateFilter;
 use Sonata\DoctrineORMAdminBundle\Filter\ModelFilter;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Sonata\Form\Type\DatePickerType;
-use Symfony\Component\Form\ChoiceList\ChoiceList;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Zeiterfassung\Entity\ScannerLogEntry;
 
@@ -78,7 +77,7 @@ final class ScannerLogAdmin extends AbstractAdmin
     {
         $form
             ->add('id')
-            ->add('level', ChoiceList::class, [
+            ->add('level', ChoiceType::class, [
                 'choices' => ScannerLogEntry::log_levels()
                 ])
             ->add('message')

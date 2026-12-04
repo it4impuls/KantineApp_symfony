@@ -18,6 +18,7 @@ class CostumerFixture extends Fixture
             $costumer->active = true;
             $costumer->firstname = 'F'.$i;
             $costumer->lastname = 'L'.$i;
+            $costumer->setMeasure(array_rand(Costumer::MEASURE));
             $manager->persist($costumer);
         }
 

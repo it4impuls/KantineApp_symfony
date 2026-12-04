@@ -41,6 +41,22 @@ class Costumer
         "" => ""
     ];
 
+    public const MEASURE = [
+      "Brevia" => "BREVIA",
+      "Aperio" => "APERION",
+      "Primo" => "PRIMO",
+      "Animo" => "ANIMO",
+      "Reha" => "REHA",
+      "Vario" => "VARIO",
+      "Nova" => "NOVA",
+      "Alia" => "ALIA",
+      "Modus" => "MODUS",
+      "Tempus" => "TEMPUS",
+      "Opus" => "OPUS",
+      "Provida" => "PROVIDA",
+      "" =>  "",  # Empty measure for unknown cases
+    ];
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -109,6 +125,10 @@ class Costumer
     #[Choice(choices: Costumer::DEPARTMENTS, message: '{{ value }} not a valid department. Possible departments: {{ choices }}')]
     #[ORM\Column(length: 255, nullable: true)]
     private ?string $Department = null;
+
+    #[Choice(choices: Costumer::MEASURE, message: '{{ value }} not a valid measure. Possible measures: {{ choices }}')]
+    #[ORM\Column(length: 255, options: ['default' => ''])]
+    private string $Measure = "";
 
     public function __tostring()
     {
@@ -180,11 +200,23 @@ class Costumer
         return $this->Department;
     }
 
-    public function setDepartment(?string $Department): static
+    public function setDepartment(string $Department): static
     {
         $this->Department = trim(strtoupper($Department));
 
         return $this;
+    }
+
+    public function getMeasure(): string
+    {
+      return $this->Measure;
+    }
+
+    public function setMeasure(string $Measure): static
+    {
+      $this->Measure = trim(strtoupper($Measure));
+
+      return $this;
     }
 
     public function getFullName()

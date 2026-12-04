@@ -52,11 +52,19 @@ final class CostumerAdmin extends AbstractAdmin
             ])
             ->add('enddate')
             ->add('Department', ChoiceFilter::class, [
-            'field_type' => ChoiceType::class,
-            'field_options' => [
-                'choices' => Costumer::DEPARTMENTS
-            ]
-        ]);
+                'field_type' => ChoiceType::class,
+                'field_options' => [
+                    'choices' => Costumer::DEPARTMENTS
+                ]
+            ])
+            ->add('Measure', ChoiceFilter::class, [
+                'field_type' => ChoiceType::class,
+                'field_options' => [
+                    'multiple' => true,
+                    'choices' => Costumer::MEASURE
+                ]
+            ])
+        ;
     }
 
     protected function configureListFields(ListMapper $list): void
@@ -70,6 +78,9 @@ final class CostumerAdmin extends AbstractAdmin
             ])
             ->add('Department', null, [
                 'choices' => Costumer::DEPARTMENTS,
+            ])
+            ->add('Measure', null, [
+                'choices' => Costumer::MEASURE,
             ])
             ->add('enddate', null, [
                 'widget' => 'single_text',
@@ -93,7 +104,7 @@ final class CostumerAdmin extends AbstractAdmin
 
     protected function configureExportFields(): array
     {
-        return ['id', 'firstname', 'lastname', 'Department', 'active'];
+        return ['id', 'firstname', 'lastname', 'Department', 'Measure', 'active'];
     }
 
 
@@ -129,6 +140,9 @@ final class CostumerAdmin extends AbstractAdmin
             ->add('Department', ChoiceType::class, [
                 'choices' => Costumer::DEPARTMENTS,
             ])
+            ->add('Measure', ChoiceType::class, [
+                'choices' => Costumer::MEASURE,
+            ])
         ;
     }
 
@@ -144,6 +158,7 @@ final class CostumerAdmin extends AbstractAdmin
             ])
             ->add('Barcode', 'barcode')             // custom types defined in config/packages/sonata_doctrine_orm_admin.yaml
             ->add('Department')
+            ->add('Measure')
         ;
     }
 }

@@ -168,6 +168,14 @@ final class TimeEntryAdmin extends AbstractAdmin
             ]
         ]);
 
+        $filter->add('user.Measure', ChoiceFilter::class, [
+            'field_type' => ChoiceType::class,
+            'field_options' => [
+                'multiple' => true,
+                'choices' => Costumer::MEASURE
+            ]
+        ]);
+
         $filter->add('missingCheckinCheckout', CallbackFilter::class, [
             'field_type' => CheckboxType::class,
             'callback' => function ($qb, $alias, $field, $value) {
@@ -210,6 +218,7 @@ final class TimeEntryAdmin extends AbstractAdmin
                 ],
             ])
             ->add('user.department', null, ['label' => 'Department'])
+            ->add('user.measure', null, ['label' => 'Measure'])
             ->addIdentifier('checkinTime', null, ['label' => 'Check-in', 'format' => 'd.m.Y - H:i:s'])
             ->add('checkoutTime', null, ['label' => 'Check-out', 'format' => 'd.m.Y - H:i:s'])
             ->add(ListMapper::NAME_ACTIONS, null, [
@@ -226,6 +235,7 @@ final class TimeEntryAdmin extends AbstractAdmin
         $show
             ->add('user.fullName', null, ['label' => 'Name'])
             ->add('user.department', null, ['label' => 'Department'])
+            ->add('user.measure', null, ['label' => 'Measure'])
             ->add('checkinTime', null, [
                 'label' => 'Check-in',
                 'format' => 'd.m.Y - H:i',
@@ -241,7 +251,7 @@ final class TimeEntryAdmin extends AbstractAdmin
     // -------------------------------------------------------------------
     protected function configureExportFields(): array
     {
-        return ['user.fullName', 'user.Department', 'checkinTime', 'checkoutTime'];
+        return ['user.fullName', 'user.Department', 'user.Measure', 'checkinTime', 'checkoutTime'];
     }
 
 //     public function getExportFormats(): array

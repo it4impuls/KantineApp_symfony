@@ -28,7 +28,7 @@ final class CostumerController extends AbstractFOSRestController
     private function flashCostumerAddError(Costumer $costumer, string $error)
     {
         $this->addFlash('error', new TranslatableMessage(
-            "%firstname% %lastname% in %dep% could not me added: %cause%",
+            "%firstname% %lastname% in %dep% could not be added: %cause%",
             [
                 '%cause%' => $error,
                 '%firstname%' => $costumer->firstname,

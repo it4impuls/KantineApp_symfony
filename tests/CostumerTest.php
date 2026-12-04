@@ -18,6 +18,7 @@ class CostumerTest extends KernelTestCase
         return new static::$class($env, $debug, 'kantine');
     }
     
+    // TODO: tatsächlich tests schreiben...
     public function testSomething(): void
     {
         $kernel = self::bootKernel();
